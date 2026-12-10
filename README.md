@@ -1,6 +1,6 @@
 ## 👋 김경욱 | Baseball Data Analyst
 
-야구 트래킹 데이터로 선수 육성과 구단 의사결정에 쓰이는 근거를 만듭니다.
+야구 트래킹 데이터를 공부하고 분석합니다.
 현장과 데이터 사이의 소통, 그리고 데이터가 친숙한 문화를 만드는 일에 관심이 많습니다.
 
 - 📝 기술 블로그: [baseballdata.tistory.com](https://baseballdata.tistory.com/)
